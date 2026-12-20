@@ -1,8 +1,0 @@
-# Archivos temporales de Python
-__pycache__/
-*.pyc
-*.pyo
-
-# Archivos del entorno virtual
-venv/
-.venv/
