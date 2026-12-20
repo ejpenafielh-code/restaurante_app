@@ -1,7 +1,7 @@
 #  Sabores del Ecuador
 ### Sistema modular de gestión de restaurante en Python
 
-**Estudiante:** Jeremy Peñafiel  
+**Estudiante:** Edison Peñafiel  
 **Asignatura:** Programación Orientada a Objetos  
 **Actividad:** Semana 4
 
