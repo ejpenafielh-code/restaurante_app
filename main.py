@@ -2,7 +2,7 @@
 # Importamos las clases de nuestro proyecto
 from modelos.producto import Producto
 from modelos.cliente import Cliente
-from servicios.restaurante import Restaurante
+from restaurante import Restaurante
 
 
 # Creamos nuestro restaurante
